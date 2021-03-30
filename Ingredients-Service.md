@@ -3,12 +3,10 @@
 Данный сервис отвечает за создание и удаление ингредиентов. 
 Все данные о калорийности и содержании БЖУ выводятся в виде одной таблицы. 
 
-***
 
 ### Диаграмма базы данных
 
-![](https://vk.com/im?peers=c21_483984191_147506714&sel=308636309&z=photo308636309_457246455%2Fmail630578)
-
+![](https://sun9-64.userapi.com/impg/808gO39Mg7RvUgFPf0lL1apX68x9ZlXp0no80g/vDt3JuvTSrA.jpg?size=161x212&quality=96&sign=ac5100d5a1789e7aa5573df9afbc6a15&type=album)
 
 ***
 
